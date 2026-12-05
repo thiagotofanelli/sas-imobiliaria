@@ -1,0 +1,6 @@
+{
+  "name": "ImobCore ERP",
+  "description": "Plataforma SaaS de gestão imobiliária multiempresa com controle de imóveis, pessoas, contratos, financeiro e cobranças automáticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
